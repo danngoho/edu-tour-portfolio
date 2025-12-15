@@ -23,7 +23,10 @@ export default function Certificate() {
   return (
     <Wrapper>
       <Title>My Certificate</Title>
-      <Img src="/images/6ffb8823-a2c1-4904-b4f1-c7a10a079e0f.jpg" alt="Certificate" />
+      <Img
+        src="/images/6ffb8823-a2c1-4904-b4f1-c7a10a079e0f.jpg"
+        alt="Certificate"
+      />
     </Wrapper>
   );
 }
